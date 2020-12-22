@@ -1,0 +1,1 @@
+22/12/2020 Kanban project created. Weight init and parallelization G&Y
